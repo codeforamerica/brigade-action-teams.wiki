@@ -1,4 +1,5 @@
-A Brigade Action Team (BAT) is a collaboration between members of different brigades from the Code for America national brigade network.
-Additionally, a BAT can be a collaborative project between multiple brigades.
+A Brigade Action Team (BAT) is a collaboration between members of different brigades from the Code for America national brigade network. For example, there could be a Brigade Congress planning team who could help with event planning or a knowledge sharing team who would help document and share information across the network, such as event planning, how to run a meet-up, and other best practices.
+
+Additionally, a BAT can be a collaborative project between multiple brigades. Although the BAT framework was not specifically for coding projects, the communication and collaboration infrastructure can be applied just the same. For example, what if Code for Tulsa wants to work with Code for Asheville to help advance the [NC Re-entry project](https://github.com/Open-NC/reentry-project-center) to then impact both communities? Or what if members from Code for Charlotte, Code for Atlanta, and Code for DC want to work on a voter education initiative? A brigade action team could be formed to help foster the collaboration between those efforts.
 
 View the [listing](https://github.com/codeforamerica/brigade-action-teams/wiki/Brigade-Action-Team-Index) of all active Brigade Action Teams from the Code for America brigade network.
